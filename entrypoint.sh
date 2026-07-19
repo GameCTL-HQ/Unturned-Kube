@@ -59,6 +59,7 @@ if [ "${GAMECTL_MANAGE_CONFIG:-1}" = "1" ] || [ ! -f "$CMDS" ]; then
     echo "Map $map"
     [ -n "${SERVER_PASSWORD:-}" ] && echo "Password ${SERVER_PASSWORD}"
     [ -n "${OWNER_STEAMID:-}" ] && echo "Owner ${OWNER_STEAMID}"
+    [ -n "${GSLT:-}" ] && echo "GSLT ${GSLT}"
     echo "Perspective ${PERSPECTIVE:-Both}"
     [ "$(echo "${PVP:-true}" | tr '[:upper:]' '[:lower:]')" = "false" ] && echo "PvE"
     [ -n "${EXTRA_COMMANDS:-}" ] && printf '%s\n' "${EXTRA_COMMANDS}"
